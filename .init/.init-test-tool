@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/home/kavia/workspace/code-generation/pixelflow-asset-manager-31374-30922/pixelflow_frontend"
+}
